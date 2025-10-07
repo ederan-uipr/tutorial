@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Aprende C#, Python, JavaScript, HTML y CSS con ejemplos y consola en el navegador." />
+<meta name="theme-color" content="#ffffff" />
+<!-- Rendimiento: preconexión a CDN usados por Pyodide u otros -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<title>Aprende Código</title>
+  <script type="module" crossorigin src="/assets/index-CAr83HwG.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Diz61x6w.css">
+</head>
+<body>
+<div id="root"></div>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw-v2.js').catch(()=>{})
+    })
+  }
+  // Sync theme-color with current theme
+  const m = document.querySelector('meta[name="theme-color"]')
+  const apply = () => {
+    const dark = document.documentElement.classList.contains('dark') || window.matchMedia('(prefers-color-scheme: dark)').matches
+    if (m) m.setAttribute('content', dark ? '#0f172a' : '#ffffff')
+  }
+  apply()
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', apply)
+  new MutationObserver(apply).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] })
+  </script>
+</body>
+</html>

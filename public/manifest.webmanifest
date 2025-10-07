@@ -1,0 +1,12 @@
+{
+  "name": "Aprende Código",
+  "short_name": "Aprende",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "/assets/logo.svg", "sizes": "120x38", "type": "image/svg+xml" }
+  ]
+}
+
